@@ -1,13 +1,16 @@
 # tolo-relation-stub
 
+[tolo-tenant-management](https://github.com/pj-hoakari/tolo-tenant-management) の代わりに、所属の参照と登録許可の照会に応答する開発用のスタブサーバー  
+応答の内容はシードの JSON ファイルで決める
+
+## 起動
+
 ```bash
 go run ./cmd/server --data ./testdata/sample.json
 ```
 
-データは`--data`フラグもしくは`RELATION_DATA`環境変数でJSONファイルパスを渡す　　
-
-フラグが優先される  
-
+データは`--data`フラグもしくは`RELATION_DATA`環境変数でJSONファイルパスを渡す  
+両方を指定した場合はフラグが優先される  
 `--data` も `RELATION_DATA` も指定がない場合は起動時にエラー
 
 ```bash
@@ -130,7 +133,7 @@ tolo-tenant-management の登録許可の検証 API（`POST /tenants/{tenant_id}
 
 `registrationGrants` は省略できる。省略した場合、登録許可は 1 件もない
 
-ID値は単純な文字列として扱うため，制限等はなし
+ID は単純な文字列として扱い、形式の制限はない
 
 ## サンプルシードと動作例
 
