@@ -133,7 +133,7 @@ tolo-tenant-management の登録許可の検証 API（`POST /tenants/{tenant_id}
 
 `registrationGrants` は省略できる。省略した場合、登録許可は 1 件もない
 
-ID値は単純な文字列として扱うため，制限等はなし
+ID は単純な文字列として扱い、形式の制限はない
 
 ## サンプルシードと動作例
 
